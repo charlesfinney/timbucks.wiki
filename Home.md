@@ -89,14 +89,14 @@ Or Telephone:
         US: +1 408 638 0986  or +1 646 558 8665  
     Meeting ID: 589 756 1542  
     International numbers available: https://zoom.us/u/d5tyQ1qz1  
-
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
-  
+
 ## Credits: 
 [Anatoly Burov](https://github.com/shkeletor) - Lead Developer  
 [Charles Finney](https://github.com/charlesfinney) - Co-Founder  
 [Tim Roosevelt](https://github.com/Troosey) - Co-Founder    
-
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ## License
