@@ -10,19 +10,20 @@ Russian app for crypto ATM's and Michelin guide for establishments accepting cry
 *    [Background](#background)  
 *    [Competitive Examples](#competitive-examples)  
 *    [Setup Section](#project-section)  
-     *    [requirements](#requirements)  
-     *    [install lesson](#lesson)  
-     *    [Exercise](#exercise)  
-     *    [Exercise Answer](#exercise-answer) 
+     *    [Requirements](#requirements)  
+     *    [Installation](#installation) 
+     *    [Lesson 1](#lesson-1) 
+     *    [Exercise 1](#exercise-1)  
+     *    [Exercise 1 Answer](#exercise-1-answer) 
 *    [Optimize Section](#project-section)  
-     *    [lesson](#lesson)  
-     *    [lesson](#lesson)  
-     *    [Exercise](#exercise)  
-     *    [Exercise Answer](#exercise-answer) 
+     *    [lesson 2](#lesson-2)  
+     *    [lesson 3](#lesson-3)  
+     *    [Exercise 2](#exercise-2)  
+     *    [Exercise 2 Answer](#exercise-2-answer) 
 *    [Maintain Section](#project-section)  
      *    [Query lesson](#query-lesson)  
-     *    [create lesson](#create-lesson) 
-     *    [update and delete lesson](#update-and-delete-lesson)  
+     *    [Create lesson](#create-lesson) 
+     *    [Update and delete lesson](#update-and-delete-lesson)  
      *    [lesson](#lesson)
      *    [Exercise](#exercise)  
      *    [Exercise Answer](#exercise-answer) 
@@ -110,31 +111,31 @@ For teachers who want to explore more courses, we posted a more extensive list i
 
 ***
 <sup>[back to table of contents](#table-of-contents)</sup>
-## 
+### Installation 
 
 ***
 <sup>[back to table of contents](#table-of-contents)</sup>
-## 
+### Lesson 1
 
 ***
 <sup>[back to table of contents](#table-of-contents)</sup>
-## 
+### Exercise 1
 
 ***
 <sup>[back to table of contents](#table-of-contents)</sup>
-## 
+###  Exercise 1 Answer
 
 ***
 <sup>[back to table of contents](#table-of-contents)</sup>
-## 
+## Optimize Section
 
 ***
 <sup>[back to table of contents](#table-of-contents)</sup>
-## 
+### lesson 2
 
 ***
 <sup>[back to table of contents](#table-of-contents)</sup>
-## 
+### lesson 3
 
 ***
 <sup>[back to table of contents](#table-of-contents)</sup>
