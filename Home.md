@@ -1,5 +1,5 @@
 #### You are very welcome to [contribute info or links](https://github.com/charlesfinney/colearning_roadmap/issues/new)
-<p align="center"><img src="https://github.com/charlesfinney/chervony/blob/master/site_images/chervonyLogo.png" width="400" alt="Chervony Mobile App"></p>
+<p align="center"><img src="https://github.com/charlesfinney/chervony/blob/master/site_images/" width="400" alt="Course picture"></p>
 
 ## Course Purpose: 
 Russian app for crypto ATM's and Michelin guide for establishments accepting crypto currencies+
@@ -49,7 +49,55 @@ Russian app for crypto ATM's and Michelin guide for establishments accepting cry
 ***
 <sup>[back to table of contents](#table-of-contents)</sup>
 ## Competitive Examples
+### Top courses based on stars
 
+1. [Ada Developers Academy’s Jump Start Curriculum](https://github.com/Ada-Developers-Academy/jump-start) (223 stars)
+
+ADA’s Jump Start Curriculum helps prospective students become familiar with the tools, concepts, and vocabulary they’ll need to be successful in the larger program. Each lesson begins with stating learning goals, so students can be sure they’re retaining what they need to prior to entering the program.
+
+2. [React From Zero](https://github.com/kay-is/react-from-zero) (207 stars)
+
+React From Zero is a straightforward introduction to React that is broken into 17 parts. Each part of the tutorial is in the code for that lesson, using comments to explain concepts in React and examples right in the editor. Each lesson also links to a preview of how the code renders in a browser, so you can follow along and immediately see the outcome of code while you’re learning.
+
+3. [Hear Me Code’s Python Lessons](https://github.com/shannonturner/python-lessons) (199 stars)
+
+Hear Me Code, based in Washington, D.C., is an organization that offers free, beginner-friendly classes to women. This repository has a “Start Here” guide for those who’ve never installed or run Python before. The lessons are broken into 16 sections, each covering a different concept. Hear Me Code’s slides are also hosted on GitHub, so it’s easy for you to follow this curriculum on your own.
+
+4. [Ada Developers Academy’s Textbook Curriculum](https://github.com/Ada-Developers-Academy/textbook-curriculum) (154 stars)
+
+Ada Developers Academy is a tuition-free program for women and gender-diverse people to learn software development. Their first repository on this list is their textbook curriculum, which anyone can use. It touches on everything from Git and agile workflows to Ruby, Rails, databases, JavaScript, and Backbone.js.
+
+5. [Prep Course for North American University’s Chapter of Association for Computing Machinery International Collegiate Programming Competition](https://github.com/NAU-ACM/ACM-ICPC-Preparation) (82 stars)
+
+This repository is an 11-week prep course for programming competitions, but it can be used to practice algorithm challenges for interviews or improve algorithmic thinking. Prior programming knowledge and familiarity with data structures will help students who want to get started with this advanced course.
+
+Top courses based on forks
+
+1. [Stanford TensorFlow Tutorials](https://github.com/chiphuyen/stanford-tensorflow-tutorials) (2,452 forks)
+
+These tutorials go along with Stanford’s TensorFlow for Deep Learning Research course. The syllabus, slides, and lecture notes are all available on the website, and each week’s assignments and examples are available in this repository.
+
+2. [Deep Learning Specialization on Coursera](https://github.com/Kulbear/deep-learning-coursera) (1,133 forks)
+
+This student-created repository includes all work from Coursera’s Deep Learning Specialization programming assignments. While this repository itself is not a curriculum, it’s a helpful guide for self-teaching and reading more about the concepts and solutions from this deep learning series of courses.
+
+3. [Creative Applications of Deep Learning with Tensorflow](https://github.com/pkmital/CADL) (591 forks)
+
+This repository is comprised of assignments and lecture transcripts for Kadenze Academy’s Creative Applications of Deep Learning with TensorFlow curriculum. There are a total of five courses, and the repository also contains extensive documentation on setup and getting started with the tools students will need.
+
+4. [Practical RL: A course in reinforcement learning in the wild](https://github.com/yandexdataschool/Practical_RL) (401 forks)
+
+This course is taught on-campus in Russian at the Higher School of Economics, but its online version is available to both English and Russian speakers. The entire course is nine weeks long, and the repository also contains bonus materials for students to explore after completing the curriculum.
+
+5. [Data Science Coursera](https://github.com/mGalarnyk/datasciencecoursera) (152 forks)
+
+Michael Galarnyk, a Data Science M.A. student, decided to document his journey through Johns Hopkins’ Coursera Data Science curriculum as a supplement to his program at UC San Diego. Along with a directory for each course and its assignments, there’s also a link to a blog post reviewing each course week-by-week, so prospective students can get an idea of what to expect each week.
+
+Find more course materials in the Education Community
+
+For teachers who want to explore more courses, we posted a more extensive list in the GitHub Education Community. You’ll find tips, tricks, and scripts from teachers around the world who are passionate about computer science education.
+
+[Go to the Education Community site](https://education.github.community/t/20-of-the-most-popular-courses-on-github/27832)
 ***
 <sup>[back to table of contents](#table-of-contents)</sup>
 
