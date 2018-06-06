@@ -8,9 +8,9 @@ Russian app for crypto ATM's and Michelin guide for establishments accepting cry
 *    [Questions and Feedback](#questions-and-feedback)  
 *    [Course Objective and Scope](#project-objective-and-scope)  
 *    [Background](#background)  
-*    [Competitive Examples](#compatitive-examples)  
+*    [Competitive Examples](#competitive-examples)  
 *    [Setup Section](#project-section)  
-     *    [lesson](#lesson)  
+     *    [requirements](#requirements)  
      *    [install lesson](#lesson)  
      *    [Exercise](#exercise)  
      *    [Exercise Answer](#exercise-answer) 
@@ -41,13 +41,67 @@ Russian app for crypto ATM's and Michelin guide for establishments accepting cry
 1. Who is the project for?
 1. What problem does it attack?
 1. What are the benefits and outcomes?
-
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
-### Competitive Examples
 
+## Background 
+
+***
+<sup>[back to table of contents](#table-of-contents)</sup>
+## Competitive Examples
+
+***
+<sup>[back to table of contents](#table-of-contents)</sup>
+
+## Setup Section
+
+***
+<sup>[back to table of contents](#table-of-contents)</sup>
+
+### Requirements
+
+***
+<sup>[back to table of contents](#table-of-contents)</sup>
 ## 
 
+***
+<sup>[back to table of contents](#table-of-contents)</sup>
+## 
 
+***
+<sup>[back to table of contents](#table-of-contents)</sup>
+## 
+
+***
+<sup>[back to table of contents](#table-of-contents)</sup>
+## 
+
+***
+<sup>[back to table of contents](#table-of-contents)</sup>
+## 
+
+***
+<sup>[back to table of contents](#table-of-contents)</sup>
+## 
+
+***
+<sup>[back to table of contents](#table-of-contents)</sup>
+## 
+
+***
+<sup>[back to table of contents](#table-of-contents)</sup>
+## 
+
+***
+<sup>[back to table of contents](#table-of-contents)</sup>
+## 
+
+***
+<sup>[back to table of contents](#table-of-contents)</sup>
+## 
+
+***
+<sup>[back to table of contents](#table-of-contents)</sup>
 ## Join Our Team
 
 Contributions are very welcome: 
@@ -62,7 +116,9 @@ Examples
 Payout range from $50 up to $500 per contribution depending on module complexity.
 Join now! Start developing. Help others and get paid.  
 
-<sup>[back to table of contents](#table-of-contents)</sup>  
+***
+<sup>[back to table of contents](#table-of-contents)</sup>
+ 
 ## Support the Project 
 Find this useful?
 
@@ -74,7 +130,10 @@ If you'd like to donate towards our efforts in the open source world, you can us
 - **[LBC](http://coinbin.org/lbc)**: `$$$$$$`
 - **[SC](http://coinbin.org/sc)**: `$$$$$$`
 
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
+
+
 
 ## contact:
 [Zoom 589-756-1542](https://zoom.us/j/5897561542) 
